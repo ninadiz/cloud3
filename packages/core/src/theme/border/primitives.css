@@ -1,0 +1,24 @@
+/**
+ * Flowbite v3.1 — Border Primitives
+ * Source: Figma → Variables → Primitives collection
+ * Border radius · Border width
+ */
+:root {
+  /* ─── Border Radius ─────────────────────────────── */
+  --radius-0:    0px;
+  --radius-sm:   2px;
+  --radius:      4px;
+  --radius-md:   6px;
+  --radius-lg:   8px;
+  --radius-xl:   12px;
+  --radius-2xl:  16px;
+  --radius-3xl:  24px;
+  --radius-full: 9999px;
+
+  /* ─── Border Width ──────────────────────────────── */
+  --border-0:  0px;
+  --border-1:  1px;
+  --border-2:  2px;
+  --border-4:  4px;
+  --border-8:  8px;
+}

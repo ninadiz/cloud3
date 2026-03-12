@@ -1,0 +1,112 @@
+/**
+ * Design tokens — semantic color tokens for light and dark mode.
+ * These are the ONLY colors that should be used in components.
+ * All values reference primitives from primitives.css.
+ */
+
+@import './primitives.css';
+
+/* ─── Light mode (default) ─────────────────────────────────────────────── */
+:root {
+  /* Text */
+  --token-text-white:       var(--color-white);
+  --token-text-body:        var(--color-gray-900);
+  --token-text-muted:       var(--color-gray-500);
+  --token-text-subtle:      var(--color-gray-400);
+  --token-text-disabled:    var(--color-gray-300);
+  --token-text-inverse:     var(--color-white);
+  --token-text-link:        var(--color-primary-600);
+  --token-text-link-hover:  var(--color-primary-700);
+
+  /* Text — semantic */
+  --token-text-success:     var(--color-success-700);
+  --token-text-warning:     var(--color-warning-700);
+  --token-text-danger:      var(--color-danger-700);
+  --token-text-info:        var(--color-primary-700);
+
+  /* Background */
+  --token-bg-page:          var(--color-white);
+  --token-bg-surface:       var(--color-gray-50);
+  --token-bg-elevated:      var(--color-white);
+  --token-bg-overlay:       var(--color-white);
+  --token-bg-sunken:        var(--color-gray-100);
+  --token-bg-disabled:      var(--color-gray-100);
+  --token-bg-inverse:       var(--color-gray-900);
+
+  /* Background — semantic */
+  --token-bg-primary:       var(--color-primary-600);
+  --token-bg-primary-hover: var(--color-primary-700);
+  --token-bg-primary-subtle:var(--color-primary-50);
+  --token-bg-success:       var(--color-success-600);
+  --token-bg-success-subtle:var(--color-success-50);
+  --token-bg-warning:       var(--color-warning-500);
+  --token-bg-warning-subtle:var(--color-warning-50);
+  --token-bg-danger:        var(--color-danger-600);
+  --token-bg-danger-subtle: var(--color-danger-50);
+
+  /* Border */
+  --token-border-default:   var(--color-gray-200);
+  --token-border-strong:    var(--color-gray-300);
+  --token-border-focus:     var(--color-primary-500);
+  --token-border-disabled:  var(--color-gray-200);
+
+  /* Border — semantic */
+  --token-border-success:   var(--color-success-500);
+  --token-border-warning:   var(--color-warning-500);
+  --token-border-danger:    var(--color-danger-500);
+  --token-border-info:      var(--color-primary-500);
+}
+
+/* ─── Dark mode ─────────────────────────────────────────────────────────── */
+[data-theme='dark'],
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    /* Text */
+    --token-text-white:       var(--color-white);
+    --token-text-body:        var(--color-gray-50);
+    --token-text-muted:       var(--color-gray-400);
+    --token-text-subtle:      var(--color-gray-500);
+    --token-text-disabled:    var(--color-gray-600);
+    --token-text-inverse:     var(--color-gray-900);
+    --token-text-link:        var(--color-primary-400);
+    --token-text-link-hover:  var(--color-primary-300);
+
+    /* Text — semantic */
+    --token-text-success:     var(--color-success-400);
+    --token-text-warning:     var(--color-warning-400);
+    --token-text-danger:      var(--color-danger-400);
+    --token-text-info:        var(--color-primary-400);
+
+    /* Background */
+    --token-bg-page:          var(--color-gray-950);
+    --token-bg-surface:       var(--color-gray-900);
+    --token-bg-elevated:      var(--color-gray-800);
+    --token-bg-overlay:       var(--color-gray-800);
+    --token-bg-sunken:        var(--color-gray-950);
+    --token-bg-disabled:      var(--color-gray-800);
+    --token-bg-inverse:       var(--color-gray-50);
+
+    /* Background — semantic */
+    --token-bg-primary:       var(--color-primary-500);
+    --token-bg-primary-hover: var(--color-primary-400);
+    --token-bg-primary-subtle:var(--color-primary-950);
+    --token-bg-success:       var(--color-success-500);
+    --token-bg-success-subtle:var(--color-success-950);
+    --token-bg-warning:       var(--color-warning-500);
+    --token-bg-warning-subtle:var(--color-warning-950);
+    --token-bg-danger:        var(--color-danger-500);
+    --token-bg-danger-subtle: var(--color-danger-950);
+
+    /* Border */
+    --token-border-default:   var(--color-gray-700);
+    --token-border-strong:    var(--color-gray-600);
+    --token-border-focus:     var(--color-primary-400);
+    --token-border-disabled:  var(--color-gray-700);
+
+    /* Border — semantic */
+    --token-border-success:   var(--color-success-500);
+    --token-border-warning:   var(--color-warning-500);
+    --token-border-danger:    var(--color-danger-500);
+    --token-border-info:      var(--color-primary-400);
+  }
+}

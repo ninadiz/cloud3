@@ -1,0 +1,27 @@
+/**
+ * Flowbite v3.1 — Layout Primitives
+ * Source: Figma → Variables → Primitives collection
+ * Max width · Container breakpoints
+ */
+:root {
+  /* ─── Max Width ─────────────────────────────────── */
+  --max-w-xs:  320px;
+  --max-w-sm:  384px;
+  --max-w-md:  448px;
+  --max-w-lg:  512px;
+  --max-w-xl:  576px;
+  --max-w-2xl: 672px;
+  --max-w-3xl: 768px;
+  --max-w-4xl: 896px;
+  --max-w-5xl: 1024px;
+  --max-w-6xl: 1152px;
+  --max-w-7xl: 1280px;
+
+  /* ─── Container Breakpoints ─────────────────────── */
+  --container-xs:  380px;
+  --container-sm:  640px;
+  --container-md:  768px;
+  --container-lg:  1024px;
+  --container-xl:  1280px;
+  --container-2xl: 1563px;
+}

@@ -1,0 +1,212 @@
+/**
+ * Flowbite v3.1 — Semantic Color Tokens
+ * Source: Figma → Variables → Themes collection
+ * Values reference primitives.css via var(--color-*)
+ * Light mode: :root  |  Dark mode: [data-theme="dark"] or .dark
+ *
+ * Usage: import both files, primitives.css first, then tokens.css
+ */
+
+/* ─────────────────────────────────────────────────
+   LIGHT MODE (default)
+───────────────────────────────────────────────── */
+:root {
+  /* Background */
+  --token-bg-primary:            var(--color-white);
+  --token-bg-primary-soft:       var(--color-white);
+  --token-bg-primary-medium:     var(--color-white);
+  --token-bg-primary-strong:     var(--color-white);
+  --token-bg-secondary:          var(--color-gray-050);
+  --token-bg-secondary-soft:     var(--color-gray-050);
+  --token-bg-secondary-medium:   var(--color-gray-050);
+  --token-bg-secondary-strong:   var(--color-gray-050);
+  --token-bg-tertiary:           var(--color-gray-100);
+  --token-bg-tertiary-medium:    var(--color-gray-100);
+  --token-bg-tertiary-soft:      var(--color-gray-100);
+  --token-bg-quaternary:         var(--color-gray-200);
+  --token-bg-quaternary-medium:  var(--color-gray-200);
+  --token-bg-white:              var(--color-white);
+  --token-bg-gray:               var(--color-gray-300);
+  --token-bg-disabled:           var(--color-gray-100);
+  --token-bg-dark:               var(--color-gray-800);
+  --token-bg-dark-strong:        var(--color-gray-900);
+  --token-bg-brand:              var(--color-brand-700);
+  --token-bg-brand-soft:         var(--color-brand-100);
+  --token-bg-brand-softer:       var(--color-brand-050);
+  --token-bg-brand-medium:       var(--color-brand-200);
+  --token-bg-brand-strong:       var(--color-brand-800);
+  --token-bg-success:            var(--color-emerald-700);
+  --token-bg-success-soft:       var(--color-emerald-050);
+  --token-bg-success-medium:     var(--color-emerald-100);
+  --token-bg-success-strong:     var(--color-emerald-800);
+  --token-bg-danger:             var(--color-rose-700);
+  --token-bg-danger-soft:        var(--color-rose-050);
+  --token-bg-danger-medium:      var(--color-rose-100);
+  --token-bg-danger-strong:      var(--color-rose-800);
+  --token-bg-warning:            var(--color-orange-500);
+  --token-bg-warning-soft:       var(--color-orange-050);
+  --token-bg-warning-medium:     var(--color-orange-100);
+  --token-bg-warning-strong:     var(--color-orange-700);
+  --token-bg-purple:             var(--color-purple-500);
+  --token-bg-sky:                var(--color-sky-500);
+  --token-bg-teal:               var(--color-teal-600);
+  --token-bg-cyan:               var(--color-cyan-500);
+  --token-bg-pink:               var(--color-pink-600);
+  --token-bg-indigo:             var(--color-indigo-600);
+  --token-bg-fuchsia:            var(--color-fuchsia-600);
+  --token-bg-orange:             var(--color-orange-400);
+
+  /* Text */
+  --token-text-heading:           var(--color-gray-900);
+  --token-text-body:              var(--color-gray-600);
+  --token-text-body-subtle:       var(--color-gray-500);
+  --token-text-white:             var(--color-white);
+  --token-text-black:             var(--color-gray-900);
+  --token-text-fg-brand:          var(--color-brand-700);
+  --token-text-fg-brand-strong:   var(--color-brand-900);
+  --token-text-fg-brand-subtle:   var(--color-brand-200);
+  --token-text-fg-info:           var(--color-brand-900);
+  --token-text-fg-disabled:       var(--color-gray-400);
+  --token-text-fg-success:        var(--color-emerald-700);
+  --token-text-fg-success-strong: var(--color-emerald-900);
+  --token-text-fg-danger:         var(--color-rose-700);
+  --token-text-fg-danger-strong:  var(--color-rose-900);
+  --token-text-fg-warning:        var(--color-orange-900);
+  --token-text-fg-warning-subtle: var(--color-orange-600);
+  --token-text-fg-yellow:         var(--color-yellow-400);
+  --token-text-fg-purple:         var(--color-purple-600);
+  --token-text-fg-cyan:           var(--color-cyan-600);
+  --token-text-fg-indigo:         var(--color-indigo-600);
+  --token-text-fg-pink:           var(--color-pink-600);
+  --token-text-fg-lime:           var(--color-lime-600);
+
+  /* Border */
+  --token-border-base:                       var(--color-gray-200);
+  --token-border-base-subtle:                var(--color-gray-200);
+  --token-border-base-medium:                var(--color-gray-200);
+  --token-border-base-strong:                var(--color-gray-200);
+  --token-border-light:                      var(--color-gray-100);
+  --token-border-light-subtle:               var(--color-gray-100);
+  --token-border-light-medium:               var(--color-gray-100);
+  --token-border-muted:                      var(--color-gray-050);
+  --token-border-dark:                       var(--color-gray-800);
+  --token-border-dark-subtle:                var(--color-gray-800);
+  --token-border-brand:                      var(--color-brand-700);
+  --token-border-brand-subtle:               var(--color-brand-200);
+  --token-border-brand-light:                var(--color-brand-600);
+  --token-border-success:                    var(--color-emerald-700);
+  --token-border-success-subtle:             var(--color-emerald-200);
+  --token-border-danger:                     var(--color-rose-700);
+  --token-border-danger-subtle:              var(--color-rose-200);
+  --token-border-warning:                    var(--color-orange-600);
+  --token-border-warning-subtle:             var(--color-orange-200);
+  --token-border-purple:                     var(--color-purple-500);
+  --token-border-orange:                     var(--color-orange-400);
+  --token-border-buffer:                     var(--color-white);
+  --token-border-buffer-medium:              var(--color-white);
+  --token-border-buffer-strong:              var(--color-white);
+  --token-border-buffer-gradient-secondary:  rgba(249, 250, 251, 0.5);
+}
+
+/* ─────────────────────────────────────────────────
+   DARK MODE
+   Apply via: <html data-theme="dark"> or <html class="dark">
+───────────────────────────────────────────────── */
+[data-theme="dark"],
+.dark {
+  /* Background */
+  --token-bg-primary:            var(--color-gray-950);
+  --token-bg-primary-soft:       var(--color-gray-900);
+  --token-bg-primary-medium:     var(--color-gray-800);
+  --token-bg-primary-strong:     var(--color-gray-700);
+  --token-bg-secondary:          var(--color-gray-950);
+  --token-bg-secondary-soft:     var(--color-gray-900);
+  --token-bg-secondary-medium:   var(--color-gray-800);
+  --token-bg-secondary-strong:   var(--color-gray-700);
+  --token-bg-tertiary:           var(--color-gray-800);
+  --token-bg-tertiary-medium:    var(--color-gray-700);
+  --token-bg-tertiary-soft:      var(--color-gray-900);
+  --token-bg-quaternary:         var(--color-gray-700);
+  --token-bg-quaternary-medium:  var(--color-gray-600);
+  --token-bg-white:              var(--color-white);
+  --token-bg-gray:               var(--color-gray-600);
+  --token-bg-disabled:           var(--color-gray-800);
+  --token-bg-dark:               var(--color-gray-800);
+  --token-bg-dark-strong:        var(--color-gray-700);
+  --token-bg-brand:              var(--color-brand-600);
+  --token-bg-brand-soft:         var(--color-brand-900);
+  --token-bg-brand-softer:       var(--color-brand-950);
+  --token-bg-brand-medium:       var(--color-brand-900);
+  --token-bg-brand-strong:       var(--color-brand-700);
+  --token-bg-success:            var(--color-emerald-600);
+  --token-bg-success-soft:       var(--color-emerald-950);
+  --token-bg-success-medium:     var(--color-emerald-900);
+  --token-bg-success-strong:     var(--color-emerald-700);
+  --token-bg-danger:             var(--color-rose-700);
+  --token-bg-danger-soft:        var(--color-rose-950);
+  --token-bg-danger-medium:      var(--color-rose-900);
+  --token-bg-danger-strong:      var(--color-rose-800);
+  --token-bg-warning:            var(--color-orange-600);
+  --token-bg-warning-soft:       var(--color-orange-950);
+  --token-bg-warning-medium:     var(--color-orange-900);
+  --token-bg-warning-strong:     var(--color-orange-700);
+  --token-bg-purple:             var(--color-purple-500);
+  --token-bg-sky:                var(--color-sky-500);
+  --token-bg-teal:               var(--color-teal-500);
+  --token-bg-cyan:               var(--color-cyan-500);
+  --token-bg-pink:               var(--color-pink-500);
+  --token-bg-indigo:             var(--color-indigo-500);
+  --token-bg-fuchsia:            var(--color-fuchsia-500);
+  --token-bg-orange:             var(--color-orange-400);
+
+  /* Text */
+  --token-text-heading:           var(--color-white);
+  --token-text-body:              var(--color-gray-400);
+  --token-text-body-subtle:       var(--color-gray-400);
+  --token-text-white:             var(--color-white);
+  --token-text-black:             var(--color-gray-900);
+  --token-text-fg-brand:          var(--color-brand-500);
+  --token-text-fg-brand-strong:   var(--color-brand-400);
+  --token-text-fg-brand-subtle:   var(--color-brand-200);
+  --token-text-fg-info:           var(--color-brand-300);
+  --token-text-fg-disabled:       var(--color-gray-600);
+  --token-text-fg-success:        var(--color-emerald-600);
+  --token-text-fg-success-strong: var(--color-emerald-300);
+  --token-text-fg-danger:         var(--color-rose-500);
+  --token-text-fg-danger-strong:  var(--color-rose-300);
+  --token-text-fg-warning:        var(--color-orange-300);
+  --token-text-fg-warning-subtle: var(--color-orange-500);
+  --token-text-fg-yellow:         var(--color-yellow-400);
+  --token-text-fg-purple:         var(--color-purple-500);
+  --token-text-fg-cyan:           var(--color-cyan-500);
+  --token-text-fg-indigo:         var(--color-indigo-500);
+  --token-text-fg-pink:           var(--color-pink-500);
+  --token-text-fg-lime:           var(--color-lime-500);
+
+  /* Border */
+  --token-border-base:                       var(--color-gray-800);
+  --token-border-base-subtle:                var(--color-gray-900);
+  --token-border-base-medium:                var(--color-gray-700);
+  --token-border-base-strong:                var(--color-gray-600);
+  --token-border-light:                      var(--color-gray-800);
+  --token-border-light-subtle:               var(--color-gray-900);
+  --token-border-light-medium:               var(--color-gray-700);
+  --token-border-muted:                      var(--color-gray-900);
+  --token-border-dark:                       var(--color-gray-600);
+  --token-border-dark-subtle:                var(--color-gray-700);
+  --token-border-brand:                      var(--color-brand-500);
+  --token-border-brand-subtle:               var(--color-brand-900);
+  --token-border-brand-light:                var(--color-brand-600);
+  --token-border-success:                    var(--color-emerald-600);
+  --token-border-success-subtle:             var(--color-emerald-900);
+  --token-border-danger:                     var(--color-rose-600);
+  --token-border-danger-subtle:              var(--color-rose-900);
+  --token-border-warning:                    var(--color-orange-500);
+  --token-border-warning-subtle:             var(--color-orange-900);
+  --token-border-purple:                     var(--color-purple-500);
+  --token-border-orange:                     var(--color-orange-400);
+  --token-border-buffer:                     var(--color-gray-950);
+  --token-border-buffer-medium:              var(--color-gray-900);
+  --token-border-buffer-strong:              var(--color-gray-800);
+  --token-border-buffer-gradient-secondary:  rgba(3, 7, 18, 0.5);
+}
